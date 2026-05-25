@@ -1,0 +1,7 @@
+{
+  "compilerOptions": {
+    // ...existing config...
+    "types": ["node"]
+    // ...existing config...
+  }
+}
